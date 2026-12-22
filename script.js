@@ -206,16 +206,56 @@ function renderAwards(items) {
     return;
   }
 
+  let currentScope = '';
   container.innerHTML = items
-    .map((item) => {
+    .map((item, index) => {
+      const scopeChanged = item.scope && item.scope !== currentScope;
+      if (scopeChanged) currentScope = item.scope;
+
+      const title = item.link
+        ? `<a href="${item.link}" class="award-title-link" target="_blank" rel="noopener noreferrer">${item.honour}</a>`
+        : item.honour;
+
+      let description = item.description || '';
+      if (item.expanded) description += ` ${item.expanded}`;
+
+      (item.links || []).forEach((link) => {
+        description = description.replace(link.text, `<a href="${link.url}" class="award-description-link" target="_blank" rel="noopener noreferrer">${link.text}</a>`);
+      });
+
+      const scopeLabel = scopeChanged
+        ? `<div class="award-scope-row" role="row"><div class="award-scope-label" role="cell">${item.scope}</div></div>`
+        : '';
+
       return `
-        <div class="table-row" role="row">
-          <div class="table-cell table-cell-primary" role="cell">${item.honour}</div>
-          <div class="table-cell table-cell-meta" role="cell">${item.year || '—'}</div>
+        ${scopeLabel}
+        <div class="table-row award-row" role="row">
+          <div class="table-cell table-cell-primary award-honour" role="cell">
+            ${title}
+            <button class="award-toggle" type="button" aria-expanded="false" aria-controls="award-description-${index}" data-award-toggle>
+              <span class="award-toggle-symbol" aria-hidden="true">+</span>
+              <span class="award-toggle-label">Full description</span>
+            </button>
+          </div>
+          <div class="table-cell table-cell-meta award-year" role="cell">${item.year || '—'}</div>
+          <div class="award-description" id="award-description-${index}" role="cell" hidden>${description}</div>
         </div>
       `;
     })
     .join('');
+
+  container.querySelectorAll('[data-award-toggle]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const descriptionId = button.getAttribute('aria-controls');
+      const description = document.getElementById(descriptionId);
+      const isExpanded = button.getAttribute('aria-expanded') === 'true';
+
+      button.setAttribute('aria-expanded', String(!isExpanded));
+      button.querySelector('.award-toggle-symbol').textContent = isExpanded ? '+' : '−';
+      button.querySelector('.award-toggle-label').textContent = isExpanded ? 'Full description' : 'Close description';
+      if (description) description.hidden = isExpanded;
+    });
+  });
 }
 
 /**

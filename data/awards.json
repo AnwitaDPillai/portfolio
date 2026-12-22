@@ -1,70 +1,137 @@
 [
-  {
-    "honour": "1st Place, Research Presentation Conference — Stanford Mini Fellowship on Molecular Imaging",
-    "year": "2026"
+  { "scope": "International",
+    "honour": "The Fountain Magazine Essay Competition",
+    "year": "2025",
+    "link": "https://fountainmagazine.com/blog/2025-essay-contest-winners/",
+    "description": "Top Ten entrant from a global, competitive pool of 79 shortlisted writers for my piece A Love Letter to Human Error, on the theme “Real or Fake?”: Reflections on How We Experience Life in the AI Age."
   },
   {
-    "honour": "Very High Commendation (Top 1%), John Locke Global Essay Prize (Politics)",
-    "year": "2026"
+    "scope": "International",
+    "honour": "16th Waterman Fund Essay Contest for Emerging Writers",
+    "year": "2025",
+    "link": "https://www.watermanfund.org/2025/07/24/meet-shane-behler-and-anderson-smith-award-recipients-of-the-2025-waterman-fund-essay-contest/",
+    "description": "One of 13 finalists amongst 70+ essays for The Calculus of Human Trace, a multi-part narrative examining human impact on natural ecosystems, ecological regeneration (such as post-wildfire recovery), and active environmental stewardship through trail restoration and Leave No Trace education."
   },
   {
-    "honour": "Winner (1 of 35 from 3,000+), New York Times Student Essay Contest",
-    "year": "2026"
+    "scope": "International",
+    "honour": "Perse School Aristotelian Award",
+    "year": "2024",
+    "link": "https://www.perse.co.uk/news/2024-25-perse-aristotelian-award-winners-announced/",
+    "description": "Named Highly Commended (Top 5 in Arts/Humanities; top ~3.5% of a record 143 international entries) and awarded a £20 cash prize for an independent 16-source economics study evaluating globalisation’s cyclical “economic shockwave” effects across developing markets, contrasting South Korea’s industrialisation with Sub-Saharan African commodity dependence and North–South wealth inequality."
   },
   {
-    "honour": "Top Ten Finalist, The Fountain Magazine Essay Competition",
-    "year": "2026"
+    "scope": "International",
+    "honour": "Oxford Scholastica Essay Competition",
+    "year": "2025",
+    "link": "https://www.oxfordscholastica.com/resources/essay-competition/results/",
+    "description": "Highly Commended (Top 100 entries out of 650+ global submissions; top ~15% overall selectivity) for The Staircase to Healing, an autoethnographic trauma-theory essay subsequently expanded into an 11-page SSRN research paper, Staircase to Healing: Autoethnography, Somatic Memory, and the Limits of Recovery in Trauma Theory.",
+    "links": [
+      {
+        "text": "Staircase to Healing: Autoethnography, Somatic Memory, and the Limits of Recovery in Trauma Theory",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441583"
+      }
+    ],
+    "expanded": "The paper synthesizes 8 core theoretical and clinical works (including Scarry, van der Kolk, Ricoeur, Schacter, Boyer, Didion, Frankl, and the DSM-5) across 2 years of post-trauma reflection to critique symptom-only remission models and reframe healing as continuous, porous narrative revision."
   },
   {
-    "honour": "Shortlisted, State Bank of India 'Growing Up With SBI' Short Story Contest",
-    "year": "2026"
+    "scope": "International",
+    "honour": "Queen’s Commonwealth Essay Competition",
+    "year": "2025, 2026",
+    "description": "Two-time Silver Award recipient out of 107,274 combined entries across 54 Commonwealth nations (53,434 in 2025; 53,840 in 2026) in the world’s oldest international schools’ writing competition (est. 1883). Recognized for A Commonwealth of Currents (2025), a 9-source policy essay proposing a 2% GDP climate reparations framework for climate-disrupted schools, and A Defense for the Pause (2026), a literary critique of AI-driven efficiency versus unedited human presence."
   },
   {
-    "honour": "Silver Award, Queen's Commonwealth Essay Competition",
-    "year": "2025"
+    "scope": "International",
+    "honour": "John Locke Institute Global Essay Competition",
+    "year": "2025, 2026",
+    "description": "Two-time international honoree across 150+ countries and tens of thousands of entries (17.5% shortlist rate in 2026) in an Oxford- and Princeton-affiliated academic essay competition judged by university faculty; awarded High Commendation (top 3–5%) for Locke, Rousseau, and the Crimes of Interpretation (2025, History Q1), an intellectual-history critique dismantling Bertrand Russell’s deterministic thesis on Enlightenment philosophy and 20th-century regimes, and Very High Commendation (top 1% of 100,000+ essays) for The Alpine Zone (2026, Politics Q3), a political-theory analysis diagnosing structural democratic hypoxia and proposing sortition, transnational chambers, and public epistemic infrastructure.",
+    "links": [
+      {
+        "text": "The Epistemic Censorate: Reviving Imperial China’s Audit Institutions for Democratic Accountability",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7436398"
+      }
+    ],
+    "expanded": "The Alpine Zone was later updated into a 22-page SSRN preprint, The Epistemic Censorate: Reviving Imperial China’s Audit Institutions for Democratic Accountability, and was subsequently nominated for official publication on the John Locke Institute’s digital platforms."
   },
   {
-    "honour": "Commended Winner (Top 85 of 15,000+), Foyle Young Poets of the Year Award",
-    "year": "2025"
+    "scope": "International",
+    "honour": "Korea Centre–UniKorea Foundation Essay Competition",
+    "year": "2025",
+    "link": "https://koreacentre.org/wp-content/uploads/2025/08/Winners-Korea-Centre-Essay-Competition-2025-ss.pdf",
+    "description": "National Rank 1 (₹15,000 First Prize, highest among 3 national school-division winners across India) in a bilateral public-diplomacy competition hosted by the School of International Relations and Politics (SIRP), Mahatma Gandhi University and South Korea’s UniKorea Foundation. Awarded for Growing Up With Subtitles, a 1,500-word cultural-geopolitics essay analyzing 20+ Korean films, dramas, literary works, and artists to examine Hallyu as non-Western soft power, emotional literacy (han, jeong, nunchi), and an antidote to Western cultural hegemony."
   },
   {
-    "honour": "First Place (High School Division), Korea Centre Essay Contest",
-    "year": "2025"
+    "scope": "International",
+    "honour": "Edmonton Japanese Community Association (EJCA) Spring Haiku Contest",
+    "year": "2025",
+    "link": "https://ejca.org/Spring-Haiku-Contest-2025",
+    "description": "1st Place ($30), Best Overall Young Poet (ages 16 and under), out of 417 entries from 209 poets across 42 countries in an international contest judged by Sumeraki Haiku Society chair and Saitama Literature Award recipient Shajin Watanabe with STARK Poets. The jury praised the work for its “fluidity in the language” and depiction of post-storm renewal."
   },
   {
-    "honour": "First Place (Best Overall Young Poet), EJCA Haiku Competition",
-    "year": "2025"
+    "scope": "International",
+    "honour": "Foyle Young Poets of the Year Award",
+    "year": "2025",
+    "link": "https://poetrysociety.org.uk/competitions/foyle-young-poets-of-the-year-award/2025-foyle-young-poets/",
+    "description": "Commended Poet (Top 85 of 100) out of 28,300+ entries from 10,000+ young poets across 135 countries (~top 0.35% worldwide) in The Poetry Society’s flagship international youth competition, judged by Colette Bryce and Will Harris. Selected for publication in the 2025 Commended Poets Anthology for Marginalia, an experimental meta-poem dramatizing workshop-style editorial dissection and the tension between raw maternal grief and poetic restraint."
   },
   {
-    "honour": "Commendation (History), John Locke Global Essay Prize",
-    "year": "2025"
+    "scope": "International",
+    "honour": "Pulitzer Center Local Letters for Global Change",
+    "year": "2026",
+    "description": "Selected as 1 of 27 student speakers (~1.5% selection rate) out of ~1,800 global participants to present at the 2026 Local Letters Student Forum (contest results pending). Delivered live policy-advocacy remarks to an international audience of 50+ peers examining marine ecosystem degradation, coastal livelihoods, and climate adaptation in Kochi, synthesising investigative climate reporting by Pulitzer Center journalists Jayashree Nandi and Tannu Jain. The host liked one of my lines so well that she posted it in the chat. Peer comments included: “Anwita, great job uncovering the current challenges of climate change! Thank you for reaching out to decision-makers in your local community,” “you told it so beautifully and poetically!!!,” and “I am so impressed by the research in your letter.”"
   },
   {
-    "honour": "School Honour Award, Kendriya Vidyalaya Ernakulam",
-    "year": "2025"
+    "scope": "International",
+    "honour": "The New York Times Learning Network–Growing Up With A.I. Multimedia Challenge",
+    "year": "2026",
+    "link": "https://www.nytimes.com/2026/02/26/learning/teens-on-growing-up-with-ai.html",
+    "description": "Featured Winner (1 of 35) out of 2,500+ global submissions judged by 16 New York Times educators and editors; published in The New York Times for Wistful Glitches of a Pixelated Heart. The opening line was quoted as a section epigraph. The essay contrasts generative AI output against maternal memory, culinary embodiment, and human creative friction."
   },
   {
-    "honour": "Shortlisted Candidate, Oxford Scholastica Essay Competition",
-    "year": "2024"
+    "scope": "International",
+    "honour": "Stanford Mini Fellowship on Molecular Imaging",
+    "year": "2026",
+    "description": "Awarded first place at the Stanford Mini Fellowship Research Presentation Conference for original research presented to Stanford faculty. Selected as one of approximately 35 presenters from a pool of roughly 200 participants in the 2026 Mini Fellowship on Molecular Imaging Techniques. Received positive faculty feedback for a “fresh, underdiscussed perspective.”"
   },
   {
-    "honour": "State-Level Camp Qualifier, Vidyarthi Vigyan Manthan (VVM) Olympiad",
-    "year": "2024"
+    "scope": "National",
+    "honour": "Ocean Society of India (OSI) Marine Presentation",
+    "year": "2024",
+    "description": "3rd Place (₹2,000), advancing to the finals presentation at CSIR–CUSAT (India’s premier Council of Scientific & Industrial Research network hosted at Cochin University of Science and Technology in Kochi) in a national marine-science competition organized by the Ocean Society of India (India’s premier oceanographic and marine-policy body). Awarded for Roots, Reefs, and Restoration, a 10-intervention framework for Ernakulam’s microplastic mitigation pairing coir filtration nets, Ulva/Gracilaria seaweed absorption, and Ideonella sakaiensis degradation with 6 implementation steps and critical trade-off/equity analysis."
   },
   {
-    "honour": "Highly Commended, Perse School of Cambridge Aristotelian Award",
-    "year": "2024"
+    "scope": "National",
+    "honour": "Vidyarthi Vigyan Manthan (VVM)",
+    "year": "2024",
+    "description": "Selected among the top 25 students in Kerala (State Level Camp qualifier) out of ~150,000 participants nationwide in India’s largest science talent search examination, jointly conducted by NCERT, the National Council of Science Museums (NCSM), and Vijnana Bharati. Completed hands-on scientific problem-solving and NCSM lab activities; additionally awarded a trophy by Xylem Learning for top examination performance and state-camp selection."
   },
   {
-    "honour": "Shortlisted Finalist, Waterman Fund Essay Contest for Emerging Writers",
-    "year": "2024"
+    "scope": "National",
+    "honour": "ICAR–CIFT 68th Foundation Day Essay Competition",
+    "year": "2025",
+    "description": "1st Place (awarded cash prize and certificate at the Foundation Day felicitation ceremony) in a student competition hosted by the ICAR–Central Institute of Fisheries Technology in Kochi, India’s premier national fisheries-research institute. Recognized for a personal marine-conservation essay reflecting on coastal childhood memories with my grandfather and the imperative of intergenerational ocean stewardship."
   },
   {
-    "honour": "National Rank 13, ICAI Commerce Olympiad",
-    "year": "2024"
+    "scope": "National",
+    "honour": "Veer Baal Diwas National Poetry Competition–MyGov",
+    "year": "2025",
+    "description": "National Rank 13 (Top 20 of 691 entries nationwide; ~2.9% selection rate; ₹1,000 prize) in “The Spirit of Patriotism” poetry contest hosted by the Ministry of Women & Child Development and MyGov (Government of India) honoring the historical sacrifice of the Sahibzadas. Earned in my debut poetry competition."
   },
   {
-    "honour": "Official State Representative for Kerala, IMD MET Olympiad",
-    "year": "2024"
+    "scope": "National",
+    "honour": "National Meteorological Olympiad–IMD 150th Anniversary",
+    "year": "2024–25",
+    "description": "State Rank 2 (₹2,000) and selected as a state representative (fully funded travel and lodging) for the national finals in New Delhi, organised by the India Meteorological Department (IMD) with the South Asian Meteorological Association and Indian Meteorological Society to mark IMD’s 150th anniversary. Attended the IMD 150th Foundation Day ceremony at Bharat Mandapam (coinciding with the launch of Mission Mausam and IMD Vision-2047), where I met Prime Minister Narendra Modi and received personal praise from him."
+  },
+  {
+    "scope": "National",
+    "honour": "State Bank of India (SBI) Bank Day Creative Writing Contest",
+    "year": "2026",
+    "description": "Shortlisted Finalist and invited guest at SBI’s official Bank Day celebrations, hosted by India’s largest public-sector commercial bank. Recognized for Quietudes, a character-driven short story exploring Indian Sign Language (ISL), accessibility, and quiet public-service empathy through a first-time regional woman bank manager and her deaf daughter."
+  },
+  {
+    "scope": "National",
+    "honour": "ICAI Commerce Olympiad",
+    "year": "2024",
+    "description": "All-India Rank 13 (National Merit/Cash Award of ₹1,000, placing among the top cash-prize recipients nationwide) in a national finance, economics, and accounting assessment conducted across 6 grade levels by the Institute of Chartered Accountants of India (ICAI), India’s statutory chartered accountancy body."
   }
 ]

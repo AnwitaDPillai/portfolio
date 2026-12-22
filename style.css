@@ -792,6 +792,97 @@ a {
   color: var(--color-ink) !important;
 }
 
+.award-scope-row {
+  display: block;
+  border-bottom: 1px solid var(--color-ink);
+  background-color: var(--color-ink);
+  color: var(--color-canvas);
+}
+
+.award-scope-label {
+  padding: 0.75rem clamp(1.25rem, 2.5vw, 2.25rem);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+#awards-table .award-row {
+  grid-template-columns: minmax(0, 82%) minmax(0, 18%);
+  align-items: stretch;
+}
+
+.award-honour {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.award-year {
+  justify-content: center;
+  text-align: center;
+}
+
+.award-title-link,
+.award-description-link {
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.award-title-link:hover,
+.award-title-link:focus-visible,
+.award-description-link:hover,
+.award-description-link:focus-visible {
+  color: var(--color-redaction);
+  border-bottom-color: var(--color-redaction);
+  outline: none;
+}
+
+.award-toggle {
+  appearance: none;
+  border: 0;
+  border-top: 1px solid var(--color-archive);
+  background: transparent;
+  color: var(--color-ink);
+  padding: 0.45rem 0 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.award-toggle:hover,
+.award-toggle:focus-visible {
+  color: var(--color-redaction);
+  outline: none;
+}
+
+.award-toggle-symbol {
+  color: var(--color-redaction);
+  font-size: 18px;
+  line-height: 1;
+}
+
+.award-description {
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--color-ink);
+  padding: clamp(1.25rem, 2.2vh, 1.85rem) clamp(1.25rem, 2.5vw, 2.25rem);
+  font-family: var(--font-sans);
+  font-size: clamp(14px, 1.25vw, 18px);
+  line-height: 1.75;
+  background-color: rgba(197, 160, 89, 0.08);
+}
+
+.award-description[hidden] {
+  display: none;
+}
+
 /* Body Cells Typography */
 .table-body .table-cell {
   font-family: var(--font-sans);
@@ -1604,6 +1695,31 @@ h3:hover::after {
     opacity: 0.75;
     text-align: left;
     justify-content: flex-start;
+  }
+
+  .award-scope-label {
+    padding: 0.65rem 1.25rem;
+  }
+
+  #awards-table .award-row {
+    display: flex;
+  }
+
+  .award-honour {
+    gap: 0.75rem;
+  }
+
+  .award-year {
+    text-align: left;
+  }
+
+  .award-description {
+    width: 100%;
+    margin-top: 0.35rem;
+    padding: 1rem 0 0;
+    border-top: 1px solid var(--color-archive);
+    font-size: 14px;
+    line-height: 1.65;
   }
 
   /* Experience Mobile (< 768px) */

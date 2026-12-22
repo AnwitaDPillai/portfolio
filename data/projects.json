@@ -1,5 +1,11 @@
 [
   {
+    "name": "The Disclosure Delta",
+    "description": "Developed an AI safety research project, examining how public accounts of AI-agent incidents evolve as new evidence emerges. Built a source-linked database covering five incidents, connecting 30 claims across 17 sources through 13 assessed relationships. Designed an interactive web platform featuring incident timelines, claim comparisons, evidence classifications, and CSV export. The project explores how to distinguish genuine contradictions from differences in scope, terminology, confidence, and reporting stage.",
+    "link": "https://anwitadpillai.github.io/the-disclosure-delta/",
+    "image": ""
+  },
+  {
     "name": "The Ledger",
     "description": "An interactive archive of effort. The Ledger is a data visualization of every competition, fellowship, application, and program I've submitted to since 2024 (including some of my older works since 2017) — wins, losses, pending results, and the ones that went quiet. It tracks ~100 entries across the years, rendered as a scroll-driven mountain range: wins as peaks, losses as valleys, pending results as stars still in flight.",
     "link": "https://anwitadpillai.github.io/the-ledger/",
@@ -30,9 +36,27 @@
     "image": ""
   },
   {
+    "name": "Jargonaut",
+    "description": "Building an AI system to map strategic opacity and audience-dependent ambiguity in institutional and diplomatic texts rather than collapsing nuance into literal translations, informed by correspondence with Oxford Digital Diplomacy professor Corneliu Bjola and frameworks on strategic ambiguity and communicative superposition.",
+    "link": "",
+    "image": ""
+  },
+  {
+    "name": "Debt of the Earth (DOTE)",
+    "description": "Developing an AI-driven research initiative aimed at quantifying historical colonial extraction and climate debt to evaluate how empirical accountability intersects with climate and diplomatic negotiations.",
+    "link": "",
+    "image": ""
+  },
+  {
+    "name": "Pleiades",
+    "description": "Created and structured a creative-action conservation project around a 4-phase, 8-month roadmap (Jan–Aug 2027; 8 weekly creative-lab workshops, 3 mentors, 15 participant stipends at $60 each, and a $2,500 baseline / $4,150 projected budget) pairing environmental storytelling, anthologies, advocacy toolkits, and translations, currently seeking funding.",
+    "link": "",
+    "image": ""
+  },
+  {
     "name": "Gold as Grammar",
     "description": "A 100,000-word feminist historiography examining how women in colonial South Asia used material objects such as gold, salt, and cloth as grammars of political refusal.",
-    "link": "https://anwitadpillai.substack.com/",
+    "link": "",
     "image": ""
   }
 ]
